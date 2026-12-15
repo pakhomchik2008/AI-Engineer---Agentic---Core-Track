@@ -57,7 +57,7 @@ else:
 openai = OpenAI(api_key=api_key)
 
 # %% load the twin's data (added)
-TWIN_DIR = Path(__file__).resolve().parent.parent / "1_foundations" / "twin"
+TWIN_DIR = Path(__file__).resolve().parent.parent / "Agentic-Core-Track" / "1_foundations" / "twin"
 
 for needed in ("summary.txt", "linkedin.pdf"):
     if not (TWIN_DIR / needed).exists():
