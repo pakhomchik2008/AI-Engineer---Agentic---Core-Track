@@ -1,0 +1,43 @@
+the agent landscape
+
+Builders - n8n,elevenlabs,openai aent Builder
+products - claude code,cowork,openclaw
+runtimes = aws lambda, aws bedrock agentcore,claude managed agents
+frameworks - openai agents sdk,crewai,langraph/langchain
+
+agent frameworks - helper code that makes it easier to create agents based on LLM calls
+
+- orchestration -> chaining 2gether llm calls
+- tool calling -> equipping an llm with abilities,including with MCP
+- construction llm imputs and interpreting outputs -> including a technique called 'structured outputs'
+
+this allows you to easily code an 'agent loop' -> an LLM in a loop with tools to achieve a goal
+
+Agent frameworks
+OpenAI Agent sdk
+Google ADK
+AWS Strands agents
+
+'tools' give LLMs abilitiees
+the power to carry out actions like --> query database or look up stocks prices
+
+context engineering
+
+
+RAG - retrieve relevant external nowledge,equip ur agent with useful tools -> agentic rag
+Memory - retaining useful information across conversations, short-term memory, long-term-memor(any other info that has been stored in prior conversations)
+Context selection - choosing which info to provide
+Context compression - summarising info to save tokens
+tool calling - obtaining external info and executing actions
+context window management - managing the model's limited input capacity
+dynamic context - adapting information to the current task
+
+Context - Instructions/system prompt
+Long-Term memory
+State/History 
+Retrieved Info
+Available Tools
+User prompt
+
+structured oututs
+
